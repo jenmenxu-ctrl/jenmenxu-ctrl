@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="100%" stop-color="#EEF2F6"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="1184" height="324" rx="26" fill="url(#bg)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="8" y1="84" x2="1192" y2="84" stroke="#E2E8F0" stroke-width="0.75" stroke-opacity="0.55"/>
+  <line x1="296" y1="8" x2="296" y2="332" stroke="#E2E8F0" stroke-width="0.75" stroke-opacity="0.55"/>
+  
+  <circle cx="152" cy="170" r="88" stroke="#3B82F6" stroke-width="1.2" stroke-opacity="0.22"/>
+  <circle cx="152" cy="170" r="62" stroke="#2563EB" stroke-width="1.5" stroke-opacity="0.4"/>
+  <circle cx="152" cy="170" r="34" fill="#2563EB" stroke="#FFFFFF" stroke-width="2.5"/>
+  <circle cx="144" cy="162" r="5" fill="#FFFFFF" fill-opacity="0.4"/>
+
+  <text x="340" y="132" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', sans-serif" font-size="52" font-weight="700" letter-spacing="-1" fill="#0F172A">jenmenxu-ctrl</text>
+  <rect x="340" y="34" width="136" height="28" rx="14" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="408" y="53" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="12.5" font-weight="600" fill="#1D4ED8">macOS · AI · Craft</text>
+  <text x="340" y="180" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'SF Pro Text', sans-serif" font-size="21" font-weight="500" fill="#334155">用第一性原理打造真正省心的桌面 AI 实操助手与苹果极简风网页工具</text>
+  <text x="340" y="212" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14.5" fill="#64748B">Building Pragmatic Desktop AI Agents, Creator Workflows & Minimalist Web Apps</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'SF Pro Text', sans-serif" font-size="13" font-weight="500">
+    <rect x="340" y="246" width="160" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="420.0" y="266" text-anchor="middle" fill="#334155">macOS 桌面智能体</text>
+    <rect x="512" y="246" width="160" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="592.0" y="266" text-anchor="middle" fill="#334155">本地大模型推理</text>
+    <rect x="684" y="246" width="142" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="755.0" y="266" text-anchor="middle" fill="#334155">创作者工具链</text>
+    <rect x="838" y="246" width="148" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/><text x="912.0" y="266" text-anchor="middle" fill="#334155">Apple 极简风 PWA</text>
+  </g>
+</svg>
